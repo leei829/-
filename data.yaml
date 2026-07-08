@@ -1,0 +1,8 @@
+path: C:\Users\zyh31\Desktop\恶劣天气—嵌入式—终版\datasets\bvn\self_yolo
+train: images\train
+val: images\val
+test: images\test
+
+nc: 4
+names: ['car', 'tricycle', 'bicycle', 'person']
+anchors: auto     #从train3开始加上的。训练启动时自动根据你数据集里小车、远处行人、三轮车聚类生成适配小目标的锚框。
